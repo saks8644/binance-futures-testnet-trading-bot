@@ -1,0 +1,2 @@
+"""Core trading bot package."""
+
